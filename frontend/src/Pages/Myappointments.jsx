@@ -76,7 +76,7 @@ const Myappointments = () => {
   {
     const options=
     {
-      key:"rzp_test_xWuAjh4qFAuptt",
+      key:process.env.REACT_APP_RAZORPAY_KEY_ID,
       amount:order.amount,
       currency:order.currency,
       name:"Prescripto",
