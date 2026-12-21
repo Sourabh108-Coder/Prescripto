@@ -3187,7 +3187,158 @@ h4 {
   color: transparent;  /* Hides placeholder text on focus */
 }
 
+
+
+/* ================= MOBILE RESPONSIVE CSS ================= */
+
+@media screen and (max-width: 768px) {
+
+  .profile-container {
+    width: 100%;
+    padding: 15px;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+
+  .up-sec {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    width: 100%;
+  }
+
+  .profile-image2 {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .profile-details {
+    width: 100%;
+    margin-top: 0;
+    padding: 0;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    box-sizing: border-box;
+  }
+
+  .profile-details h1 {
+    font-size: 1.7rem;
+    text-align: center;
+  }
+
+  .education-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .experience-btn {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+
+  .appointment-fee {
+    padding-top: 10px;
+    text-align: center;
+  }
+
+  .availability {
+    justify-content: center;
+    flex-wrap: wrap;
+    font-size: 16px;
+    padding-top: 10px;
+  }
+
+  .checkbox-label {
+    font-size: 16px;
+    justify-content: center;
+  }
+
+  .checkbox-label h3 {
+    font-size: 17px;
+  }
+
+  .about-section {
+    margin-left: 0;
+    padding: 20px 5px 0;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: justify;
+    font-size: 15px;
+  }
+
+  .address-section {
+    margin-left: 0;
+    padding: 10px 5px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: left;
+    font-size: 15px;
+  }
+
+  .edit-btn {
+    display: block;
+    margin: 25px auto;
+    padding: 12px 30px;
+    font-size: 15px;
+    width: auto;
+    max-width: 100%;
+  }
+
+  .custom-input {
+    width: 100%;
+    height: 40px;
+    padding: 0 10px;
+    font-size: 15px;
+    box-sizing: border-box;
+  }
+
+}
+
+
+/* ================= SMALL MOBILE SCREENS ================= */
+
+@media screen and (max-width: 480px) {
+
+  .profile-container {
+    padding: 10px;
+  }
+
+  .profile-image2 {
+    width: 150px;
+    height: 150px;
+  }
+
+  .profile-details h1 {
+    font-size: 1.5rem;
+  }
+
+  .education-info {
+    gap: 8px;
+  }
+
+  .about-section,
+  .address-section {
+    font-size: 14px;
+  }
+
+  .edit-btn {
+    padding: 11px 25px;
+    font-size: 14px;
+  }
+
+}
+
 /* Doctor profile page css ends */
+
+
+
 .no-appointments {
   display: flex;
   flex-direction: column;
